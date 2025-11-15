@@ -3,75 +3,89 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>АО «Tele2» — Блог / Продукты</title>
+  <title>Tele2 — Блог / Продукты</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body class="d-flex flex-column min-vh-100">
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="index.html">AO Tele2</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav4"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="nav4">
+    <a class="navbar-brand fw-bold fs-4" href="index.html">TELE2</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">О компании</a></li>
         <li class="nav-item"><a class="nav-link" href="team.html">Команда</a></li>
-        <li class="nav-item"><a class="nav-link active" href="blog.html">Блог/Продукты</a></li>
+        <li class="nav-item"><a class="nav-link active fw-bold" href="blog.html">Блог / Продукты</a></li>
         <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
+
+<header class="py-5 text-center border-bottom bg-white">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Блог и продукты</h1>
+    <p class="text-muted mt-2">Советы, статьи и тарифы для дома и бизнеса от Tele2.</p>
+  </div>
+</header>
+
+
 <main class="py-5">
   <div class="container">
-    <div class="d-flex justify-content-between align-items-center mb-4">
-      <h1 class="h4 mb-0">Блог и продукты</h1>
+
+
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-column flex-md-row gap-3">
+      <h2 class="h4 mb-0">Наши продукты и статьи</h2>
       <form class="d-flex" role="search" onsubmit="event.preventDefault()">
         <input class="form-control me-2" type="search" placeholder="Поиск..." aria-label="Search">
         <button class="btn btn-outline-primary" type="submit">Найти</button>
       </form>
     </div>
 
+
     <div class="row g-4">
 
       <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://via.placeholder.com/800x400?text=Товар+А" class="card-img-top" alt="">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <img src="https://via.placeholder.com/800x400?text=Тариф+Стандарт" class="card-img-top rounded-top-4" alt="">
           <div class="card-body">
-            <h5 class="card-title">Тариф «Стандарт»</h5>
-            <p class="card-text">Для домашних пользователей — стабильное подключение и поддержка.</p>
+            <h5 class="card-title fw-bold">Тариф «Стандарт»</h5>
+            <p class="card-text text-secondary">Для домашних пользователей — стабильное подключение и поддержка.</p>
           </div>
-          <div class="card-footer bg-transparent">
-            <a href="#" class="btn btn-sm btn-primary">Купить</a>
-            <a href="#" class="btn btn-sm btn-outline-secondary">Подробнее</a>
+          <div class="card-footer bg-white border-0 d-flex gap-2">
+            <a href="#" class="btn btn-sm btn-primary flex-fill">Купить</a>
+            <a href="#" class="btn btn-sm btn-outline-secondary flex-fill">Подробнее</a>
           </div>
         </div>
       </div>
 
       <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://via.placeholder.com/800x400?text=Товар+B" class="card-img-top" alt="">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <img src="https://via.placeholder.com/800x400?text=Выделенный+канал" class="card-img-top rounded-top-4" alt="">
           <div class="card-body">
-            <h5 class="card-title">Выделенный канал</h5>
-            <p class="card-text">Для бизнеса — гарантированная пропускная способность и SLA.</p>
+            <h5 class="card-title fw-bold">Выделенный канал</h5>
+            <p class="card-text text-secondary">Для бизнеса — гарантированная пропускная способность и SLA.</p>
           </div>
-          <div class="card-footer bg-transparent">
-            <a href="#" class="btn btn-sm btn-primary">Запросить</a>
-            <a href="#" class="btn btn-sm btn-outline-secondary">Подробнее</a>
+          <div class="card-footer bg-white border-0 d-flex gap-2">
+            <a href="#" class="btn btn-sm btn-primary flex-fill">Запросить</a>
+            <a href="#" class="btn btn-sm btn-outline-secondary flex-fill">Подробнее</a>
           </div>
         </div>
       </div>
 
       <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://via.placeholder.com/800x400?text=Статья" class="card-img-top" alt="">
+        <div class="card h-100 shadow-sm border-0 rounded-4">
+          <img src="https://via.placeholder.com/800x400?text=Статья" class="card-img-top rounded-top-4" alt="">
           <div class="card-body">
-            <h5 class="card-title">Как выбрать тариф для дома</h5>
-            <p class="card-text">Профессиональные советы по выбору интернет-решения.</p>
+            <h5 class="card-title fw-bold">Как выбрать тариф для дома</h5>
+            <p class="card-text text-secondary">Профессиональные советы по выбору интернет-решения.</p>
           </div>
-          <div class="card-footer bg-transparent">
-            <a href="#" class="btn btn-sm btn-outline-primary">Читать</a>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-sm btn-outline-primary w-100">Читать</a>
           </div>
         </div>
       </div>
@@ -87,17 +101,21 @@
         <li class="page-item"><a class="page-link" href="#">Вперёд</a></li>
       </ul>
     </nav>
+
   </div>
 </main>
 
+
 <footer class="mt-auto bg-dark text-white py-4">
   <div class="container d-flex justify-content-between">
-    <div>© <span id="year4"></span> AO Tele2</div>
-    <div><a href="contacts.html" class="text-white text-decoration-none">Связаться</a></div>
+    <div>© <span id="year"></span> Tele2 Kazakhstan</div>
+    <a href="contacts.html" class="text-white text-decoration-none">Связаться с нами</a>
   </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
