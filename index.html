@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>АО «Tele2» — Главная</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">AO Tele2</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">О компании</a></li>
+          <li class="nav-item"><a class="nav-link" href="team.html">Команда</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Блог/Продукты</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <header class="bg-light py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <h1 class="display-5 fw-bold">Интернет и решения для бизнеса от Tele2</h1>
+          <p class="lead">Стабильные домашние и корпоративные тарифы, современные ИТ-решения и сервисы связи.</p>
+          <a href="about.html" class="btn btn-primary btn-lg me-2">Узнать больше</a>
+          <a href="blog.html" class="btn btn-outline-primary btn-lg">Наши товары</a>
+        </div>
+        <div class="col-md-5">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Акция — Домашний интернет</h5>
+              <p class="card-text">Скорость до 500 Мбит/с. Подключение за 1 день.</p>
+              <a href="contacts.html" class="btn btn-primary">Подключиться</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="h4 mb-0">Последние товары и новости</h2>
+        <a href="blog.html" class="link-primary">Все новости</a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="https://via.placeholder.com/800x400?text=Продукт+1" class="card-img-top" alt="product1">
+            <div class="card-body">
+              <h5 class="card-title">Домашний интернет — Старт</h5>
+              <p class="card-text">Стабильный тариф для дома: оптимальное соотношение цены и скорости.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a href="blog.html" class="btn btn-sm btn-outline-primary">Подробнее</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="https://via.placeholder.com/800x400?text=Новость+1" class="card-img-top" alt="news1">
+            <div class="card-body">
+              <h5 class="card-title">Партнёрство с крупным ритейлом</h5>
+              <p class="card-text">Расширяем покрытие и увеличиваем пропускную способность сети.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a href="blog.html" class="btn btn-sm btn-outline-primary">Читать</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="https://via.placeholder.com/800x400?text=Продукт+2" class="card-img-top" alt="product2">
+            <div class="card-body">
+              <h5 class="card-title">Корпоративные решения</h5>
+              <p class="card-text">VPN, облачные площадки и выделенные каналы для бизнеса.</p>
+            </div>
+            <div class="card-footer bg-transparent border-0">
+              <a href="about.html" class="btn btn-sm btn-outline-primary">Услуги</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="mt-auto bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+      <div>
+        <h5 class="mb-1">АО Tele2</h5>
+        <small>© <span id="year"></span> Все права защищены</small>
+      </div>
+      <div class="text-md-end">
+        <a href="contacts.html" class="text-white text-decoration-none">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
